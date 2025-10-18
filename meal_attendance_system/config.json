@@ -1,0 +1,63 @@
+{
+    "app": {
+        "auto_focus_scan_field": true,
+        "scan_timeout_seconds": 30,
+        "title": "Test System",
+        "version": "1.0.0",
+        "window_height": 700,
+        "window_resizable": true,
+        "window_width": 1000
+    },
+    "database": {
+        "auto_backup": true,
+        "backup_interval_hours": 24,
+        "name": "meal_attendance.db"
+    },
+    "meals": {
+        "allow_duplicate_scans": false,
+        "default_meal_times": {
+            "breakfast": {
+                "end": "09:00",
+                "start": "07:00"
+            },
+            "dinner": {
+                "end": "20:00",
+                "start": "18:00"
+            },
+            "lunch": {
+                "end": "14:30",
+                "start": "12:00"
+            }
+        },
+        "meal_types": [
+            "breakfast",
+            "lunch",
+            "dinner"
+        ],
+        "session_auto_end": true
+    },
+    "reports": {
+        "date_format": "%Y-%m-%d %H:%M:%S",
+        "export_format": "csv",
+        "include_timestamps": true
+    },
+    "scanner": {
+        "auto_clear_field": true,
+        "auto_focus": true,
+        "barcode_length": 15,
+        "barcode_pattern": "^[\\w\\-]+$",
+        "input_method": "keyboard_wedge",
+        "scan_beep_enabled": true,
+        "scan_delay_ms": 50,
+        "scan_timeout_seconds": 10
+    },
+    "ui": {
+        "error_color": "#E74C3C",
+        "font_family": "Arial",
+        "font_size": 12,
+        "info_color": "#3498DB",
+        "success_color": "#2ECC71",
+        "theme": "default",
+        "warning_color": "#F39C12"
+    }
+}

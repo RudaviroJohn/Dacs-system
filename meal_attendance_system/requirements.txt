@@ -1,0 +1,17 @@
+# Meal Attendance Automation System Requirements
+# Core dependencies for the system
+
+# For barcode scanning (alternative methods)
+# pyzbar  # For advanced barcode decoding (optional)
+# opencv-python  # For camera-based scanning (optional)
+
+# Built-in Python libraries used:
+# tkinter - GUI framework (built-in)
+# sqlite3 - Database (built-in) 
+# datetime - Date/time handling (built-in)
+# csv - Data export (built-in)
+# json - Configuration files (built-in)
+
+# Note: This system is designed to work with USB barcode scanners
+# that simulate keyboard input, so no additional libraries are required
+# for basic barcode scanning functionality.
